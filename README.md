@@ -31,7 +31,7 @@ Ela contém:
 - chamadas para ação como “Começar agora” e “Ver como funciona”;
 - indicador visual de resultado ou urgência.
 
-![Hero da landing page](docs/screenshots/hero.jpg)
+![Hero da landing page](./docs/screenshots/hero.jpg)
 
 ### 2. Seção do problema
 
@@ -43,7 +43,7 @@ Entre os elementos presentes estão:
 - texto de apoio com contexto comercial;
 - cards com pontos de dor.
 
-![Seção do problema](docs/screenshots/problema.jpg)
+![Seção do problema](./docs/screenshots/problema.jpg)
 
 ### 3. Seção “Como funciona”
 
@@ -68,7 +68,7 @@ Os placeholders utilizados aqui representam:
 - benefício principal de cada componente;
 - notas sobre certificação e rastreabilidade.
 
-![Seção de ingredientes](docs/screenshots/ingredientes.jpg)
+![Seção de ingredientes](./docs/screenshots/ingredientes.jpg)
 
 ### 5. Seção de depoimentos
 
@@ -96,7 +96,7 @@ Os placeholders principais são:
 - economia;
 - badge de destaque.
 
-![Seção de compra](docs/screenshots/comprar.jpg)
+![Seção de compra](./docs/screenshots/comprar.jpg)
 
 ### 7. FAQ e rodapé
 
